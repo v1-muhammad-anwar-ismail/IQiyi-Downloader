@@ -1,0 +1,12 @@
+{
+  "base_dir": ".",
+  "n_m3u8dl_re": "N_m3u8DL-RE",
+  "ffmpeg": "ffmpeg",
+  "mkvmerge": "mkvmerge",
+  "iqiyi_downloader": "iQIYI-Downloader-main/iqiyi.py",
+  "subtitle_downloader": "Subtitle-Downloader-main/subtitle_downloader.py",
+  "cmd5x_js": "Subtitle-Downloader-main/services/iqiyi/cmd5x.js",
+  "subtitle_downloads_dir": "Subtitle-Downloader-main/downloads",
+  "subtitle_cookies_file": "Subtitle-Downloader-main/cookies/www.iq.com_cookies.txt",
+  "output_dir": "downloads"
+}

@@ -1,0 +1,79 @@
+# Subtitle-Downloader
+# Copyright (C) 2021
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-12-30 23:11+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Wayne <me@wayneclub.com>\n"
+"Language-Team: wayneclub <info@wayneclub.com>\n"
+"Language: zh-Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: services/fridayvideo.py:125
+#, python-format
+msgid ""
+"\n"
+"%s total: %s season(s)"
+msgstr "\n%s 共有：%s 季"
+
+#: services/fridayvideo.py:130
+msgid "(Provide bilingual subtitles)"
+msgstr "（提供雙語字幕）"
+
+#: services/fridayvideo.py:132
+msgid "(Provide Japanese subtitles)"
+msgstr "（提供日語字幕）"
+
+#: services/fridayvideo.py:135
+#, python-format
+msgid ""
+"\n"
+"Season %s total: %s episode(s)\tdownload season %s last episode\n"
+"---------------------------------------------------------------"
+msgstr "\n第 %s 季 共有：%s 集\t下載最後一集\n---------------------------------------------------------------"
+
+#: services/fridayvideo.py:142 services/fridayvideo.py:155
+#, python-format
+msgid ""
+"\n"
+"Season %s total: %s episode(s)\tdownload all episodes\n"
+"---------------------------------------------------------------"
+msgstr "\n第 %s 季 共有：%s 集\t下載全集\n---------------------------------------------------------------"
+
+#: services/fridayvideo.py:150
+#, python-format
+msgid ""
+"\n"
+"Total: %s episode(s)\tdownload all episodes\n"
+"---------------------------------------------------------------"
+msgstr "\n共有：%s 集\t下載全集\n---------------------------------------------------------------"
+
+#: services/fridayvideo.py:167
+#, python-format
+msgid "Finding %s ..."
+msgstr "尋找 %s ..."
+
+#: services/fridayvideo.py:225
+#, python-format
+msgid ""
+"\n"
+"Download: %s\n"
+"---------------------------------------------------------------"
+msgstr "\n下載：%s\n---------------------------------------------------------------"
+
+#: services/fridayvideo.py:234 services/fridayvideo.py:261
+msgid ""
+"\n"
+"Sorry, there's no embedded subtitles in this video!"
+msgstr "\n抱歉，此劇只有硬字幕，可去其他串流平台查看"
+
+#: services/fridayvideo.py:237
+msgid ""
+"\n"
+"\nLogin access token is expired!\nPlease clear browser cookies and re-download cookies!"
+msgstr "\n登入授權已逾期，請清除瀏覽器cookies並重新下載！"
